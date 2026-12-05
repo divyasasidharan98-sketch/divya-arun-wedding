@@ -1,16 +1,25 @@
-# Divya & Arun — Wedding Invitation
+# Arun & Divya — Wedding Invitation Website
 
-A responsive, animated wedding invitation website inspired by the supplied vertical video reference.
+A responsive, single-page wedding invitation inspired by the reference screen recording.
 
-## Deploy to Vercel
-1. Extract this ZIP.
-2. In Vercel, choose **Add New → Project** and import the extracted folder from a Git repository, or use the Vercel CLI from this folder.
-3. No build command is required. The site is static HTML/CSS/JS.
+## Preview locally
+Open `index.html` in a browser.
 
-## Invitation details included
-- Divya & Arun — 15 January 2027
-- Wedding Thalikettu: Guruvayur Temple, 7:30 AM–8:00 AM, 15 January 2027
-- Wedding Ceremony: Vishnu Inn, East Nada Auditorium, 12:10 PM–12:30 PM, 15 January 2027
-- Wedding Reception: Shabari Conventional, Haripad, 5:00 PM onwards, 17 January 2027
+## Personalise before publishing
+1. Replace the three gallery placeholders with your couple photos. For each `.photo` block, replace the text with an `<img src="images/photo-1.jpg" alt="Arun and Divya">` element and add the images in an `images` folder. Set the image CSS to `width:100%;height:100%;object-fit:cover`.
+2. In `index.html`, find `RSVP_WHATSAPP_NUMBER` and replace `91XXXXXXXXXX` with the WhatsApp number that should receive RSVPs (country code + number, digits only).
+3. Confirm the spelling and exact map pin for “Vishnuin Auditorium”, and add the reception time if required.
+4. If you want different family names, invitation wording, or event details, edit the text directly in `index.html`.
 
-The page uses Google Fonts when internet access is available; system serif fallbacks are included.
+## Publish on Vercel
+1. Create a free account at https://vercel.com/
+2. Create a new project and import this folder from a GitHub repository, or use Vercel's CLI.
+3. For a static site, use the project root as the root directory. No build command is needed; the output is the project root.
+4. Deploy. Vercel will provide a public URL you can share.
+
+You can also deploy this folder with Netlify Drop at https://app.netlify.com/drop.
+
+## Notes
+- The countdown uses India Standard Time and targets 15 January 2027 at 12:10 PM.
+- Google Maps links currently use search queries for the named venues; confirm the exact auditorium pin before sharing.
+- RSVP requires your WhatsApp number to be configured first.
